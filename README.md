@@ -1,1 +1,1 @@
-# DiscordServerSpeedy
+# SpeedysDiscordServer
